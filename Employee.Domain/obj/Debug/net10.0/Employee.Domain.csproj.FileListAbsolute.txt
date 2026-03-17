@@ -1,0 +1,11 @@
+D:\projects\myfullproject\Employee.api\Employee.Domain\bin\Debug\net10.0\Employee.Domain.deps.json
+D:\projects\myfullproject\Employee.api\Employee.Domain\bin\Debug\net10.0\Employee.Domain.dll
+D:\projects\myfullproject\Employee.api\Employee.Domain\bin\Debug\net10.0\Employee.Domain.pdb
+D:\projects\myfullproject\Employee.api\Employee.Domain\obj\Debug\net10.0\Employee.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\myfullproject\Employee.api\Employee.Domain\obj\Debug\net10.0\Employee.Domain.AssemblyInfoInputs.cache
+D:\projects\myfullproject\Employee.api\Employee.Domain\obj\Debug\net10.0\Employee.Domain.AssemblyInfo.cs
+D:\projects\myfullproject\Employee.api\Employee.Domain\obj\Debug\net10.0\Employee.Domain.csproj.CoreCompileInputs.cache
+D:\projects\myfullproject\Employee.api\Employee.Domain\obj\Debug\net10.0\Employee.Domain.dll
+D:\projects\myfullproject\Employee.api\Employee.Domain\obj\Debug\net10.0\refint\Employee.Domain.dll
+D:\projects\myfullproject\Employee.api\Employee.Domain\obj\Debug\net10.0\Employee.Domain.pdb
+D:\projects\myfullproject\Employee.api\Employee.Domain\obj\Debug\net10.0\ref\Employee.Domain.dll

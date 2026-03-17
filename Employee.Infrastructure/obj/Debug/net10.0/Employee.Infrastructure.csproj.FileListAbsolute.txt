@@ -1,0 +1,17 @@
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\Employee.Infrastructure.csproj.AssemblyReference.cache
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\Employee.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\Employee.Infrastructure.AssemblyInfoInputs.cache
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\Employee.Infrastructure.AssemblyInfo.cs
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\Employee.Infrastructure.csproj.CoreCompileInputs.cache
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\bin\Debug\net10.0\Employee.Infrastructure.deps.json
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\bin\Debug\net10.0\Employee.Infrastructure.dll
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\bin\Debug\net10.0\Employee.Infrastructure.pdb
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\bin\Debug\net10.0\Employee.Application.dll
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\bin\Debug\net10.0\Employee.Domain.dll
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\bin\Debug\net10.0\Employee.Application.pdb
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\bin\Debug\net10.0\Employee.Domain.pdb
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\Employee.50D3D88F.Up2Date
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\Employee.Infrastructure.dll
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\refint\Employee.Infrastructure.dll
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\Employee.Infrastructure.pdb
+D:\projects\myfullproject\Employee.api\Employee.Infrastructure\obj\Debug\net10.0\ref\Employee.Infrastructure.dll

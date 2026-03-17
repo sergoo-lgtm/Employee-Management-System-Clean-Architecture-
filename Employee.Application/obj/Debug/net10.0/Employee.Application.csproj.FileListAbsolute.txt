@@ -1,0 +1,15 @@
+D:\projects\myfullproject\Employee.api\Employee.Application\bin\Debug\net10.0\Employee.Application.deps.json
+D:\projects\myfullproject\Employee.api\Employee.Application\bin\Debug\net10.0\Employee.Application.dll
+D:\projects\myfullproject\Employee.api\Employee.Application\bin\Debug\net10.0\Employee.Application.pdb
+D:\projects\myfullproject\Employee.api\Employee.Application\bin\Debug\net10.0\Employee.Domain.dll
+D:\projects\myfullproject\Employee.api\Employee.Application\bin\Debug\net10.0\Employee.Domain.pdb
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\Employee.Application.csproj.AssemblyReference.cache
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\Employee.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\Employee.Application.AssemblyInfoInputs.cache
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\Employee.Application.AssemblyInfo.cs
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\Employee.Application.csproj.CoreCompileInputs.cache
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\Employee.55D0FAD1.Up2Date
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\Employee.Application.dll
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\refint\Employee.Application.dll
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\Employee.Application.pdb
+D:\projects\myfullproject\Employee.api\Employee.Application\obj\Debug\net10.0\ref\Employee.Application.dll
